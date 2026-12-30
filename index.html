@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Sereníssima</title>
+  <style>
+    :root {
+      --bg: #f6f1e8;
+      --card: #fffdf8;
+      --sage: #2e594f;
+      --sage-soft: #e6efe9;
+      --gold: #c8a052;
+      --ink: #23302c;
+      --muted: #5a6c66;
+      --border: #dfd6c5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, #eef3ef 0%, var(--bg) 42%, #efe8db 100%);
+      color: var(--ink);
+      line-height: 1.68;
+      min-height: 100vh;
+      padding: 36px 16px 56px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--sage);
+      background: var(--sage-soft);
+      border: 1px solid rgba(46, 89, 79, 0.22);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2.2rem;
+      color: var(--sage);
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    .langs {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 18px;
+      flex-wrap: wrap;
+    }
+    .langs button {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--sage);
+      font-weight: 600;
+      font-size: 0.86rem;
+      padding: 7px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .langs button.active,
+    .langs button:hover {
+      background: var(--sage);
+      border-color: var(--sage);
+      color: #fff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 30px 28px;
+      box-shadow: 0 10px 30px rgba(35, 48, 44, 0.06);
+    }
+    .section { display: none; }
+    .section.active { display: block; }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.24rem;
+      color: var(--sage);
+      margin: 22px 0 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #ede5d6;
+    }
+    h2:first-child { margin-top: 0; }
+    p, li {
+      color: var(--ink);
+      font-size: 0.96rem;
+      margin-bottom: 10px;
+    }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    .highlight {
+      background: #fbf4e3;
+      border-left: 3px solid var(--gold);
+      padding: 12px 16px;
+      border-radius: 0 12px 12px 0;
+      margin: 14px 0 18px;
+      font-size: 0.95rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      background: #eef1ef;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+    a { color: var(--sage); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 22px;
+    }
+    @media (max-width: 560px) {
+      .card { padding: 22px 18px; }
+      h1 { font-size: 1.85rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Privacy Policy • Política de Privacidade</div>
+      <h1>Sereníssima</h1>
+      <p class="subtitle">Package: <code>com.hillclimb.serenissima</code></p>
+      <div class="langs">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-pt" onclick="setLang('pt')">Português</button>
+        <button id="btn-es" onclick="setLang('es')">Español</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <!-- ENGLISH -->
+      <section id="sec-en" class="section active">
+        <div class="highlight">
+          <strong>Short version:</strong> Sereníssima works completely offline, contains <strong>no ads</strong>, <strong>no in-app purchases</strong>, <strong>no tracking</strong>, and collects <strong>zero personal data</strong>.
+        </div>
+
+        <h2>1. Information We Collect</h2>
+        <p>Sereníssima does <strong>not</strong> collect, store, transmit, sell, or share any personal information, usage analytics, device identifiers, location data, or crash reports.</p>
+        <p>All puzzle progress, completed artworks, best times, Serenity Points, and preferences (language, sound, music volume, Zen Mode, fullscreen mode) are stored <strong>100% locally on your device</strong>.</p>
+
+        <h2>2. Permissions Used</h2>
+        <ul>
+          <li><code>SET_WALLPAPER</code>: used solely when you explicitly choose to set a completed puzzle artwork as your device's home screen or lock screen wallpaper.</li>
+        </ul>
+        <p>The app does not request access to your contacts, camera, microphone, location, phone, or broad device storage.</p>
+
+        <h2>3. Manual Backup &amp; Restore</h2>
+        <p>Sereníssima offers an optional feature in the settings menu to export, restore, or share a local <code>.json</code> backup file of your progress using Android's native system file picker (Storage Access Framework). These files are created and handled strictly on your device or wherever you choose to save them. The developer never receives or accesses your backup files.</p>
+
+        <h2>4. Third-Party Services, Ads &amp; Purchases</h2>
+        <p>Sereníssima contains <strong>no third-party advertising SDKs</strong>, <strong>no analytics SDKs</strong>, <strong>no user accounts</strong>, and <strong>no in-app purchases</strong>.</p>
+        <p>Optional footer buttons in the settings menu simply open your device's email app (to send feedback) or Google Play (to rate the app) when you tap them.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>Because Sereníssima collects no personal data at all, it is safe for players of all ages and complies with COPPA, GDPR, and LGPD privacy principles.</p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>If future updates introduce any change affecting privacy, this page will be updated with a revised effective date.</p>
+
+        <h2>7. Contact</h2>
+        <p>For questions, bug reports, or suggestions, please contact:<br />
+          <a href="mailto:contatohillclimb@gmail.com">contatohillclimb@gmail.com</a>
+        </p>
+        <p style="color:var(--muted); font-size:0.86rem; margin-top:16px;">Last updated: December 29, 2026</p>
+      </section>
+
+      <!-- PORTUGUÊS -->
+      <section id="sec-pt" class="section">
+        <div class="highlight">
+          <strong>Resumo:</strong> O Sereníssima funciona 100% offline, <strong>não possui anúncios</strong>, <strong>não tem compras no app</strong>, <strong>não rastreia usuários</strong> e <strong>não coleta nenhum dado pessoal</strong>.
+        </div>
+
+        <h2>1. Dados Coletados</h2>
+        <p>O Sereníssima <strong>não</strong> coleta, armazena, transmite, vende ou compartilha quaisquer dados pessoais, estatísticas de uso, identificadores do aparelho, localização ou relatórios de erro.</p>
+        <p>Todo o progresso dos quebra-cabeças, recordes, Pontos de Serenidade e preferências (idioma, som, volume da música, Modo Zen e tela cheia) ficam salvos <strong>exclusivamente no seu dispositivo</strong>.</p>
+
+        <h2>2. Permissões Utilizadas</h2>
+        <ul>
+          <li><code>SET_WALLPAPER</code>: usada apenas quando você toca explicitamente na opção para definir uma obra concluída como papel de parede da tela inicial ou de bloqueio.</li>
+        </ul>
+        <p>O aplicativo não solicita acesso a contatos, câmera, microfone, localização, telefone ou armazenamento amplo do aparelho.</p>
+
+        <h2>3. Backup e Restauração Manual</h2>
+        <p>Nas configurações, o app oferece a opção de exportar, restaurar ou compartilhar um arquivo <code>.json</code> com seu progresso usando o seletor nativo do Android (Storage Access Framework). O arquivo é salvo apenas onde você escolher; o desenvolvedor nunca recebe nem acessa esses dados.</p>
+
+        <h2>4. Serviços de Terceiros, Anúncios e Compras</h2>
+        <p>O Sereníssima <strong>não contém SDKs de anúncios</strong>, <strong>não contém ferramentas de analytics</strong>, <strong>não exige conta</strong> e <strong>não possui compras dentro do app</strong>.</p>
+        <p>Os botões opcionais no rodapé das configurações apenas abrem seu aplicativo de e-mail (para enviar sugestões/bugs) ou a Google Play (para avaliar o app) quando acionados por você.</p>
+
+        <h2>5. Privacidade Infantil</h2>
+        <p>Como nenhum dado pessoal é coletado, o Sereníssima é seguro para todas as idades e compatível com LGPD, GDPR e COPPA.</p>
+
+        <h2>6. Alterações nesta Política</h2>
+        <p>Caso futuras atualizações alterem alguma prática de privacidade, esta página será atualizada com a nova data de vigência.</p>
+
+        <h2>7. Contato</h2>
+        <p>Para dúvidas, bugs ou sugestões, entre em contato pelo e-mail:<br />
+          <a href="mailto:contatohillclimb@gmail.com">contatohillclimb@gmail.com</a>
+        </p>
+        <p style="color:var(--muted); font-size:0.86rem; margin-top:16px;">Última atualização: 29 de dezembro de 2026</p>
+      </section>
+
+      <!-- ESPAÑOL -->
+      <section id="sec-es" class="section">
+        <div class="highlight">
+          <strong>Resumen:</strong> Sereníssima funciona completamente offline, <strong>no contiene anuncios</strong>, <strong>no tiene compras integradas</strong>, <strong>no rastrea usuarios</strong> y <strong>no recopila datos personales</strong>.
+        </div>
+
+        <h2>1. Información que Recopilamos</h2>
+        <p>Sereníssima <strong>no</strong> recopila, almacena, transmite, vende ni comparte información personal, métricas de uso, identificadores del dispositivo, ubicación ni informes de fallos.</p>
+        <p>Todo el progreso de los rompecabezas, récords, Puntos de Serenidad y preferencias (idioma, sonido, volumen, Modo Zen y pantalla completa) se guarda <strong>únicamente en tu dispositivo</strong>.</p>
+
+        <h2>2. Permisos Utilizados</h2>
+        <ul>
+          <li><code>SET_WALLPAPER</code>: se utiliza únicamente cuando eliges establecer una obra completada como fondo de pantalla de inicio o de bloqueo.</li>
+        </ul>
+        <p>La aplicación no solicita acceso a contactos, cámara, micrófono, ubicación, teléfono ni almacenamiento general del dispositivo.</p>
+
+        <h2>3. Respaldo y Restauración Manual</h2>
+        <p>En los ajustes, la app permite exportar, restaurar o compartir un archivo local <code>.json</code> con tu progreso mediante el selector nativo de Android (Storage Access Framework). El desarrollador nunca recibe ni accede a dichos archivos.</p>
+
+        <h2>4. Servicios de Terceros, Anuncios y Compras</h2>
+        <p>Sereníssima <strong>no incluye SDKs de publicidad</strong>, <strong>no incluye analíticas</strong>, <strong>no requiere cuenta</strong> y <strong>no tiene compras dentro de la aplicación</strong>.</p>
+        <p>Los botones opcionales en el pie de ajustes solo abren tu app de correo (para enviar comentarios) o Google Play (para calificar la app) cuando los pulsas.</p>
+
+        <h2>5. Privacidad Infantil</h2>
+        <p>Al no recopilar ningún dato personal, Sereníssima es seguro para jugadores de todas las edades y cumple con COPPA, GDPR y LGPD.</p>
+
+        <h2>6. Cambios en esta Política</h2>
+        <p>Si futuras actualizaciones introducen algún cambio relacionado con la privacidad, esta página se actualizará con la nueva fecha de entrada en vigor.</p>
+
+        <h2>7. Contacto</h2>
+        <p>Para consultas, errores o sugerencias, escribe a:<br />
+          <a href="mailto:contatohillclimb@gmail.com">contatohillclimb@gmail.com</a>
+        </p>
+        <p style="color:var(--muted); font-size:0.86rem; margin-top:16px;">Última actualización: 29 de diciembre de 2026</p>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Sereníssima • All progress stays peacefully on your device.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      ["en", "pt", "es"].forEach(function(code) {
+        document.getElementById("sec-" + code).classList.toggle("active", code === lang);
+        document.getElementById("btn-" + code).classList.toggle("active", code === lang);
+      });
+      document.documentElement.lang = lang;
+    }
+    (function initLang() {
+      var nav = (navigator.language || "en").toLowerCase().slice(0, 2);
+      if (nav === "pt" || nav === "es") setLang(nav);
+    })();
+  </script>
+</body>
+</html>
